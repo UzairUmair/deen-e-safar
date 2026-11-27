@@ -5070,5 +5070,97 @@
   "AI-generated historical illustration — not an authentic portrait or historical evidence.": [
     "اے آئی کی تیار کردہ تاریخی تصویر — حقیقی تصویر یا تاریخی ثبوت نہیں۔",
     "رسم تاريخي مولد بالذكاء الاصطناعي — ليس صورة أصلية أو دليلاً تاريخياً."
+  ],
+  "Answer style": [
+    "جواب کا انداز",
+    "Answer style"
+  ],
+  "Quick": [
+    "مختصر",
+    "Quick"
+  ],
+  "Detailed": [
+    "تفصیلی",
+    "Detailed"
+  ],
+  "Guided Learning": [
+    "مرحلہ وار سیکھیں",
+    "Guided Learning"
+  ],
+  "Retry request": [
+    "دوبارہ کوشش کریں",
+    "Retry request"
+  ],
+  "Finding relevant Islamic sources…": [
+    "متعلقہ اسلامی ماخذ تلاش ہو رہے ہیں…",
+    "Finding relevant Islamic sources…"
+  ],
+  "Preparing your explanation…": [
+    "وضاحت تیار ہو رہی ہے…",
+    "Preparing your explanation…"
+  ],
+  "Checking references…": [
+    "حوالوں کی جانچ ہو رہی ہے…",
+    "Checking references…"
+  ],
+  "Receiving answer…": [
+    "جواب موصول ہو رہا ہے…",
+    "Receiving answer…"
+  ],
+  "Starting your request…": [
+    "درخواست شروع ہو رہی ہے…",
+    "Starting your request…"
+  ],
+  "App navigation": [
+    "ایپ میں رہنمائی",
+    "App navigation"
+  ],
+  "Source passage": [
+    "ماخذ کا متن",
+    "Source passage"
+  ],
+  "AI conversation": [
+    "اے آئی گفتگو",
+    "AI conversation"
+  ],
+  "Checking your reply…": [
+    "جواب کی جانچ ہو رہی ہے…",
+    "Checking your reply…"
+  ],
+  "AI explanation": [
+    "اے آئی وضاحت",
+    "AI explanation"
+  ],
+  "Not checked against reviewed sources.": [
+    "جائزہ شدہ ماخذ سے اس وضاحت کی تصدیق نہیں ہوئی۔",
+    "Not checked against reviewed sources."
+  ],
+  "Recent chats": [
+    "حالیہ گفتگو",
+    "المحادثات الأخيرة"
+  ],
+  "Your personal Islamic learning companion.": [
+    "اسلامی تعلیم میں آپ کا ساتھی۔",
+    "رفيقك في تعلم الإسلام."
+  ],
+  "Sign in to see your chats": [
+    "اپنی گفتگو دیکھنے کے لیے سائن ان کریں",
+    "سجّل الدخول للاطلاع على محادثاتك"
+  ],
+  "Your saved chats will appear here.": [
+    "آپ کی محفوظ گفتگو یہاں نظر آئے گی۔",
+    "ستظهر محادثاتك المحفوظة هنا."
+  ],
+  "Browse sources": [
+    "مآخذ دیکھیں",
+    "تصفح المصادر"
+  ],
+  "Explore Seerah": [
+    "سیرت کا مطالعہ",
+    "استكشف السيرة"
+  ],
+  "What would you like to learn today?": [
+    "آج آپ کیا سیکھنا چاہتے ہیں؟",
+    "ماذا تود أن تتعلم اليوم؟"
   ]
 }

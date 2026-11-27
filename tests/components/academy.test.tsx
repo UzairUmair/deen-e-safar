@@ -29,7 +29,7 @@ beforeEach(()=>{
   });
 });
 it('renders seven tracks, filters categories and keeps unsupported biographies visibly pending',async()=>{
-  const user=userEvent.setup();renderScreen(<Academy/>);await screen.findByRole('heading',{name:/Explore the beauty/});
+  const user=userEvent.setup();renderScreen(<Academy/>);await screen.findByRole('heading',{name:/Discover Islam/});
   expect(document.querySelectorAll('.academy-track')).toHaveLength(7);
   await user.click(screen.getByRole('button',{name:'Stories of the Sahaba'}));
   expect(document.querySelectorAll('.academy-track')).toHaveLength(1);

@@ -1,5 +1,7 @@
 # Personal account center
 
+This design is implemented in the existing Account screen. Account remains the place to manage identity, saved material, preferences and security. The Academy also displays actual learning progress within each track and offers a direct route to resume a lesson.
+
 The existing Next.js hash router, Firebase identity, MongoDB User profile, account store and preferences components remain authoritative. The account center uses a cream/navy personal header with initials, real name/email, verification and creation date, a desktop section sidebar, mobile wrapping navigation and individual content cards.
 
 AccountLearning loads all bookmark pages and academy sessions with identity-change cancellation. Counts are academy completions, distinct active academy tracks and saved references; no streak or achievement is inferred. Recent activity uses actual lastAccessedAt values. Quiz history is paginated and explicitly shows loading/empty/error states. These counts do not claim to include legacy lesson completions.

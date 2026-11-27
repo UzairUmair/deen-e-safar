@@ -1,5 +1,7 @@
 # Academy image manifest
 
+The [canonical JSON manifest](academy-image-manifest.json) records the current 350 approved illustrations, including prompts, lesson IDs, alt text, dimensions, face review, and replacement history. The entries below document the 13 legacy illustrations. See the [final image audit](final-image-quality-report.md) for the current image policy and full-resolution review.
+
 Generated with the built-in image_gen tool on 16–17 November 2026; originals retained under the local Codex generated_images folder. Project assets live in public/images/academy/. WebP quality 84, cards up to 1200px wide and hero up to 1600px. No runtime generation. Each returned full-resolution original was visually inspected: no humans, faces, Prophet representations, generated writing or violence were observed. No blur was necessary because people are absent. This visual review is not an authenticity certification.
 
 Shared prompt constraints: premium cinematic realistic painterly environmental illustration; warm natural earth/cream tones; absolutely no people, Prophets, bodies, silhouettes, faces, animals, statues, text, Arabic, pseudo-lettering, weapons, flags, modern structures or graphic violence. Scene-specific prompts below summarize the submitted generation specifications. All are illustrative environments, never historical proof.

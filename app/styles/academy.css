@@ -17,3 +17,25 @@
 [data-theme=dark] .academy-hero h1{color:#f3ead9}[data-theme=dark] .academy-preview{border-color:#465451}[data-theme=dark] .academy-track-meta{color:#b8c3be}
 @media(max-width:1000px){.academy-hero>div{padding:30px}.academy-hero h1{font-size:38px}.academy-preview{gap:24px}.academy-preview h1{font-size:30px}}
 @media(max-width:700px){.academy-hero{grid-template-columns:1fr}.academy-hero>div{padding:28px 22px}.academy-hero-art{display:block;min-height:200px;max-height:240px}.academy-hero-art img{min-height:200px;position:static;aspect-ratio:16/9}.academy-hero h1{font-size:36px}.academy-preview{grid-template-columns:1fr;padding:18px;gap:22px}.academy-story-header img{max-height:230px}.academy-tracks{gap:20px}.academy-track>.academy-artwork img{max-height:270px}.academy-preview h1{font-size:29px}.academy-track h3{font-size:24px}.academy-summary{padding-block:24px}.academy-lesson{order:0}.academy-outline{order:-1}.academy-tutor{padding:18px}.academy-artwork figcaption{font-size:8px}.academy-track{padding-inline:20px}.academy-track>.academy-artwork{margin-inline:-20px}}
+
+.academy-track .academy-track-progress {
+  margin-block: 0 14px;
+  min-height: 0;
+  color: var(--muted);
+}
+.academy-track-action {
+  margin-block: 0 16px;
+}
+.academy-track-action .btn {
+  max-inline-size: 100%;
+  white-space: normal;
+}
+.academy-tutor-intro > div {
+  min-inline-size: 0;
+  flex: 1;
+}
+@media (max-width: 430px) {
+  .academy-topic input {
+    flex-basis: 100%;
+  }
+}

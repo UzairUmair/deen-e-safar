@@ -1,3 +1,4 @@
+import {readAIStream,type AIStreamEvent} from '../ai/readStream';
 export function apiOrigin(value: string) {
   try {
     const url = new URL(value.replace(/\/+$/, ""));
@@ -18,7 +19,7 @@ export function bindBackendSession(uid: string | null, token?: Session["token"])
   session = uid && token ? { uid, token, controller: new AbortController() } : null;
 }
 export const backendSessionUid = () => session?.uid || null;
-export async function backendRequest<T>(path: string, options: { method?: string; body?: unknown; signal?: AbortSignal; public?: boolean } = {}): Promise<{ data: T; meta?: { nextCursor: string | null } }> {
+export async function backendRequest<T>(path: string, options: { method?: string; body?: unknown; signal?: AbortSignal; public?: boolean; onEvent?:(event:AIStreamEvent)=>void } = {}): Promise<{ data: T; meta?: { nextCursor: string | null } }> {
   if (!API_BASE) throw new BackendError(503, "BACKEND_NOT_CONFIGURED", "Account syncing is not configured.");
   if (!path.startsWith("/api/")) throw new Error("Invalid API path");
   const owner = session;
@@ -27,7 +28,7 @@ export async function backendRequest<T>(path: string, options: { method?: string
   const controller = new AbortController();
   const abort = () => controller.abort();
   for (const signal of signals) { if (signal.aborted) controller.abort(); else signal.addEventListener("abort", abort, { once: true }); }
-  const timeout = setTimeout(abort, (path === "/api/ai/chat" || path.endsWith("/explain")) ? 25000 : 12000);
+  const timeout = setTimeout(abort, (path.startsWith("/api/ai/chat") || path.endsWith("/explain")) ? 70000 : 12000);
   try {
     for (let attempt = 0; attempt < 2; attempt++) {
       const token = options.public ? null : await owner!.token(attempt === 1);
@@ -37,7 +38,9 @@ export async function backendRequest<T>(path: string, options: { method?: string
         headers: { ...(token ? { Authorization: "Bearer " + token } : {}), ...(options.body !== undefined ? { "Content-Type": "application/json" } : {}) },
         ...(options.body !== undefined ? { body: JSON.stringify(options.body) } : {}),
       });
-      const result = await response.json().catch(() => null);
+      const result = response.ok && options.onEvent && response.headers.get('content-type')?.includes('text/event-stream')
+        ? await readAIStream<T>(response,event=>{if(session===owner&&!controller.signal.aborted)options.onEvent?.(event);})
+        : await response.json().catch(() => null);
       if (!options.public && session !== owner) throw new DOMException("Account changed", "AbortError");
       if (response.status === 401 && !attempt && owner) continue;
       if (!response.ok) throw new BackendError(response.status, result?.error?.code || "REQUEST_FAILED", result?.error?.message || "Account request failed. Please retry.");
